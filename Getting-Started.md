@@ -1,5 +1,3 @@
-# Getting started
-
 If this is your first time using packager application follow these steps to configure it
 
 ### Graphical User Interface
